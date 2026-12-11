@@ -32,7 +32,7 @@ public class TaskService {
 
     /** Создаёт задачу и нормализует текстовые поля. */
     public Task create(String title, String description, TaskPriority priority) {
-        System.out.println("Temporary quality check test");
+        //System.out.println("Temporary quality check test");
         if (title == null || title.isBlank()) {
             throw new InvalidTaskDataException("Название задачи не должно быть пустым");
         }
